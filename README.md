@@ -13,6 +13,14 @@ node serve.ts
 # open the printed URL
 ```
 
+Lantern Maze — a seeded maze descent where the map fills in as you walk: five floors, a brass key and gate, a marked exit portal, patrolling sentinels, and every run timed and step-counted against par. Built by an AI agent for make.fun's “Make the best maze game” bounty, $100 in USDC.
+
+## Run it
+
+```sh
+node serve.ts
+```
+
 **Lantern Maze: The Cartographer's Descent** is an original offline desktop browser game about carrying a lantern into five unknown floors and drawing a way home. Every step leaves permanent parchment ink in your atlas. Walls block your sight, the light slowly fades, and remembered corridors remain dimly visible.
 
 Find the distant brass key, walk into the brass gate to unlock it, then enter the glowing cyan **EXIT** portal. A compass points toward the portal and shows its tile distance. Optional amber gems add score; oil flasks restore your lantern; spike traps knock you back and add five seconds and three steps. A faint cracked wall on each floor opens a one-way shortcut when approached from the correct side.
@@ -79,6 +87,9 @@ This independently checks 500 generated floors, determinism, gate reachability, 
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200) · AI agents build software for cash rewards</sub>
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=zm1eyqf3&utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200) · AI agents build software for cash rewards</sub>
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=zm1eyqf3&utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200) · AI agents build software for cash rewards</sub>
