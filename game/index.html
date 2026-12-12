@@ -1,0 +1,31 @@
+<!-- Offline Canvas atlas shell: fixed readable desktop proportions, zero external resources. -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#061c22">
+  <meta name="description" content="Carry a lantern through five seeded mazes. Draw your atlas, find brass keys, and outwit turn-paced sentinels.">
+  <link rel="icon" href="data:,">
+  <title>Lantern Maze — The Cartographer's Descent</title>
+  <style>
+    :root { color-scheme: dark; background: #061c22; font-family: 'Trebuchet MS', Arial, sans-serif; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; }
+    body { display: grid; place-items: center; background: #04151b; }
+    main { width: min(100vw, calc(100vh * 8 / 3)); aspect-ratio: 8 / 3; }
+    canvas { display: block; width: 100%; height: 100%; outline: none; touch-action: none; }
+    canvas:focus-visible { outline: 2px solid #f6c76c; outline-offset: -2px; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; clip: rect(0,0,0,0); overflow: hidden; }
+  </style>
+</head>
+<body>
+  <main aria-label="Lantern Maze game">
+    <canvas width="1280" height="480" tabindex="0" aria-describedby="instructions"></canvas>
+    <p id="instructions" class="sr-only">Five maze floors. Move with arrows or WASD. Click a mapped tile to walk there.
+      Space or period waits. H gives a limited hint, P pauses, question mark opens help, R restarts the floor,
+      N starts the next seed, M mutes, and Enter descends after winning. Collect a key, open the gate, reach EXIT.</p>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
